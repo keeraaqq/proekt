@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Winx Doll Shop — куклы Winx Club</title>
+    <meta name="description" content="Куклы Winx Club: Блум, Стелла, Флора, Муза, Лейла и Текна. Доставка по России.">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+    <video class="top__video" autoplay muted loop playsinline poster="img/poster.jpg" aria-hidden="true">
+        <source src="img/video.mp4" type="video/mp4">
+    </video>
+    <div class="bar">
+        <a class="logo" href="#top" id="top">Winx<span>Doll</span>Shop</a>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+            <i></i><i></i><i></i>
+        </button>
+    </div>
+    <ul class="nav" id="nav">
+        <li><a href="#catalog">Каталог</a></li>
+        <li class="has-sub" id="sub-item">
+            <button type="button" id="sub-btn" aria-expanded="false" aria-haspopup="true">Покупателям</button>
+            <ul class="sub">
+                <li><a href="#why">Доставка и оплата</a></li>
+                <li><a href="#why">Гарантия</a></li>
+                <li><a href="#faq">Вопросы и ответы</a></li>
+                <li><a href="#reviews">Отзывы</a></li>
+            </ul>
+        </li>
+        <li><a href="#why">О магазине</a></li>
+        <li><a href="#contact">Контакты</a></li>
+    </ul>
+    <div class="hero">
+        <h1>Куклы Winx Club для коллекции и игры</h1>
+        <p>Блум, Стелла, Флора и другие феи с крыльями, нарядами и аксессуарами. Доставка по России.</p>
+        <a class="btn" href="#catalog">Выбрать куклу</a>
+        <ul class="stats">
+            <li><b>6</b>фей в каталоге</li>
+            <li><b>1–3 дня</b>отправка</li>
+            <li><b>14 дней</b>на возврат</li>
+        </ul>
+    </div>
+</header>
+
+<main>
+    <section id="product" hidden>
+        <div class="wrap" id="product-box"></div>
+    </section>
+
+    <div id="home">
+        <section id="catalog">
+            <div class="wrap">
+                <h2>Каталог кукол</h2>
+                <div class="grid" id="grid"></div>
+            </div>
+        </section>
+
+        <section class="why" id="why">
+            <div class="wrap">
+                <h2>Почему покупают у нас</h2>
+                <ul>
+                    <li><b>Оригинальные куклы</b>Работаем напрямую с поставщиками, к каждой кукле прилагаем чек.</li>
+                    <li><b>Бережная упаковка</b>Крылья и аксессуары упаковываем отдельно, чтобы ничего не помялось.</li>
+                    <li><b>Доставка по России</b>Курьер, пункт выдачи или почта. Бесплатно от 5 000 ₽.</li>
+                    <li><b>Возврат 14 дней</b>Не подошла кукла — вернём деньги, если упаковка не вскрыта.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="reviews">
+            <div class="wrap">
+                <h2>Отзывы покупателей</h2>
+                <div class="slider" id="slider">
+                    <div class="slide on">
+                        <p>Заказали Блум дочке на день рождения. Пришла за два дня, крылья целые, в коробке даже расчёска.</p>
+                        <b>Анна, Москва</b>
+                    </div>
+                    <div class="slide">
+                        <p>Собираю коллекцию, взяла сразу Стеллу и Музу. Упаковка аккуратная, всё как на фото.</p>
+                        <b>Мария, Казань</b>
+                    </div>
+                    <div class="slide">
+                        <p>Сначала не подошёл размер платья, магазин быстро обменял и вернул разницу в цене.</p>
+                        <b>Ольга, Самара</b>
+                    </div>
+                    <div class="ctrl">
+                        <button type="button" id="prev" aria-label="Предыдущий отзыв">&#8592;</button>
+                        <span id="count">1 / 3</span>
+                        <button type="button" id="next" aria-label="Следующий отзыв">&#8594;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq" id="faq">
+            <div class="wrap">
+                <h2>Частые вопросы</h2>
+                <details open>
+                    <summary>Как оформить заказ?</summary>
+                    <p>Нажмите «Заказать» у куклы или оставьте заявку внизу страницы. Менеджер свяжется с вами и уточнит детали.</p>
+                </details>
+                <details>
+                    <summary>Сколько идёт доставка?</summary>
+                    <p>Курьером по Москве 1–2 дня, по России 3–7 дней в зависимости от региона.</p>
+                </details>
+                <details>
+                    <summary>Можно ли вернуть куклу?</summary>
+                    <p>Да, в течение 14 дней, если упаковка не вскрыта и сохранён товарный вид.</p>
+                </details>
+                <details>
+                    <summary>Как оплатить?</summary>
+                    <p>Картой на сайте или при получении. Для подарочного заказа можем отправить без чека в коробке.</p>
+                </details>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="wrap">
+        
+                <h2>Оставить заявку</h2>
+                <form class="form" id="form" novalidate>
+                    <label for="name">Имя</label>
+                    <input id="name" name="name" type="text" autocomplete="name" required>
+                    <label for="phone">Телефон</label>
+                    <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+                    <label for="email">E-mail</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+                    <label for="text">Какая кукла вас интересует?</label>
+                    <textarea id="text" name="message" rows="3" required></textarea>
+                    <label class="check">
+                        <input type="checkbox" id="agree" name="agree" required>
+                        <span>Я согласен на обработку персональных данных</span>
+                    </label>
+
+            <button class="btn" id="send" type="submit">Отправить заявку</button>
+            <p class="msg" id="msg" role="status"></p>
+        </form>
+    </div>
+</section>
+    </div>
+</main>
+
+<footer>
+    <div class="wrap">Winx Doll Shop. Учебный проект. Winx Club — товарный знак правообладателя, сайт не является официальным.</div>
+</footer>
+
+</body>
+</html>
